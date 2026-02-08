@@ -1,0 +1,50 @@
+[project]
+name = "colorize"
+
+dynamic = ["version"]
+description = "Library for colorizing terminal output"
+
+readme = "README.md"
+requires-python = ">=3.15"
+
+license = "MIT"
+license-files = ["LICENSE"]
+
+dependencies = []
+
+app = [
+    'typing_extensions; python_version < "3.11"',
+]
+build_app = [ ]
+
+extra = [ ]
+
+all = [ ]
+
+[project.urls]
+homepage = "https://github.com/dopeghoti/colorize"
+source = "https://github.com/dopeghoti/colorize"
+issues = "https://github.com/dopeghoti/colorize/issues"
+
+[tool]
+
+[tool.black]
+target-version = [ 'py315' ]
+
+[tool.isort]
+lines_after_imports = 2
+profile = "black"
+
+[tool.mypy]
+check_untyped_defs = true
+files = ["."]
+strict_equality = true
+
+[tool.pylint]
+ignore-paths = "venv"
+
+[tool.pylint.'MESSAGES CONTROL']
+disable = [
+]
+
+[tool.setuptools_scm]
